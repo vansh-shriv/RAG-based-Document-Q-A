@@ -1,0 +1,8 @@
+streamlit==1.28.1
+pdfplumber==0.10.3
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+openai==1.3.8
+python-dotenv==1.0.0
+numpy==1.24.3
+langchain==0.1.1
